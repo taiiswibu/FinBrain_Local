@@ -1,0 +1,9 @@
+streamlit
+pandas
+pandasai
+financedatabase
+matplotlib
+openpyxl
+pyyaml
+chromadb
+sentence-transformers
